@@ -1,0 +1,33 @@
+Vina–PRODIGY-PROT (VinaPP), version 0.4.2
+
+This distribution contains a modified version of AutoDock Vina 1.1.2
+with a native C++ implementation of the PRODIGY-PROT 2.5.1 scoring model.
+Modifications include native affinity scoring, pose reranking,
+checkpoint/restart, and protein metadata preprocessing.
+
+AutoDock Vina 1.1.2
+Copyright (c) 2006-2010, The Scripps Research Institute
+Copyright (c) 2004-2010, Dr. Oleg Trott <ot14@columbia.edu>
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+https://vina.scripps.edu/
+
+PRODIGY-PROT
+Copyright 2015 Anna Vangone, Panagiotis Kastritis, Alexandre Bonvin
+Licensed under the Apache License, Version 2.0.
+See licenses/PRODIGY-PROT-Apache-2.0.txt.
+https://github.com/haddocking/prodigy
+
+FreeSASA
+Copyright (c) 2016 Simon Mitternacht
+Licensed under the MIT License (see licenses/FreeSASA-MIT.txt).
+https://github.com/mittinatten/freesasa
+The NACCESS classifier configuration (naccess.config) credits
+João Rodrigues as contributor in its original file header.
+
+Boost C++ Libraries
+Licensed under the Boost Software License, Version 1.0
+(see licenses/Boost-1.0.txt).
+https://www.boost.org/
+
+Original copyright and applicable third-party license terms remain in effect.
+This notice is for attribution and does not modify any license terms.
