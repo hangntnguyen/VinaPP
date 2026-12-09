@@ -10,14 +10,11 @@ Vina–PRODIGY-PROT combines the conformational search and optimization algorith
 
 ## Key Features
 
-- AutoDock Vina 1.1.2 docking engine.
-- Native PRODIGY-PROT binding affinity prediction.
-- Interfacial contact and non-interacting surface analysis.
-- FreeSASA 2.2.1 integration.
-- Flexible pose ranking using Vina or PRODIGY scores.
-- Task-level and Monte Carlo step-level checkpoint/restart.
-- Protein residue metadata preprocessing, including insertion codes and residue aliases.
-- Occupancy-based alternative atom location (AltLoc) handling and HETATM filtering for PRODIGY scoring.
+- Release VinaPP v0.4.2 as a precompiled Linux binary (vinapp).
+- Validate native scoring against PRODIGY-PROT 2.5.1.
+- Preserve the original AutoDock Vina search and optimization algorithms.
+- Support pose ranking using either Vina or PRODIGY scores.
+- Support task-level and Monte Carlo step-level checkpoint/restart for interrupted docking calculations.
 
 ## System Requirements
 
